@@ -18,7 +18,7 @@ public class EmployeeController {
 
     @GetMapping("/")
     public String home() {
-        return "redirect:/employees";
+        return "home";
     }
 
     @GetMapping("/employees")

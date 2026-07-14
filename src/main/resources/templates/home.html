@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Employee System</title>
+    <link rel="stylesheet" th:href="@{/style.css}">
+</head>
+<body>
+<div class="container hero-container">
+    <p class="eyebrow">Employee Management</p>
+    <h1>Welcome to the Employee System</h1>
+    <p class="hero-copy">Open the employee directory to add, update, and manage your team records.</p>
+    <div class="hero-actions">
+        <a class="button" th:href="@{/employees}">Go to Employees</a>
+        <a class="secondary-button" th:href="@{/employees/new}">Add an Employee</a>
+    </div>
+</div>
+</body>
+</html>
